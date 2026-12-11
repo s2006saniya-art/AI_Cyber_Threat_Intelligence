@@ -12,7 +12,8 @@ dataset/processed/
 dataset/split/
 
 # Trained Models
-models/
+models/*
+!models/xgboost_model.pkl
 
 # Jupyter
 .ipynb_checkpoints/
@@ -26,4 +27,5 @@ results/
 # SQLite Database
 database/
 *.db
-dataset/corrected_split/
+dataset/corrected_split/*
+!dataset/corrected_split/selected_features.json
