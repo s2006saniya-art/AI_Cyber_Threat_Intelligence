@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 import ChatWidget from "./ChatWidget";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://ai-cyber-threat-intelligence-cy1s.onrender.com";
 const PAGE_SIZE = 10;
 
 const purple = "#a78bfa";
