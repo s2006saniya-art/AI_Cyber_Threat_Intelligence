@@ -26,3 +26,4 @@ results/
 # SQLite Database
 database/
 *.db
+dataset/corrected_split/
